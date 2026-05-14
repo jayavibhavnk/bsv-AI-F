@@ -1,0 +1,20 @@
+# Storage
+boto3
+python-dotenv
+
+# HuggingFace ecosystem
+huggingface_hub
+datasets
+transformers
+peft
+trl
+accelerate
+
+# Unsloth — torch MUST stay on cu128 to match the CUDA 12.8 driver on this machine.
+# torch 2.11.0 is the highest cu128 build; needed by unsloth_zoo >= 2026.5.
+# After pip install -r requirements.txt, pin torch with:
+#   pip install "torch==2.11.0+cu128" --index-url https://download.pytorch.org/whl/cu128
+unsloth
+
+# Utilities
+sentencepiece

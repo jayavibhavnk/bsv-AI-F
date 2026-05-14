@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*.pth
+*.bin
+*.safetensors
+unsloth_compiled_cache/
+outputs/
+runs/
+*.log
+.DS_Store
